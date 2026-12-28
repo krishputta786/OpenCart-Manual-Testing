@@ -1,10 +1,11 @@
-# 🛒 OpenCart – End-to-End Manual Testing & QA Documentation
+## 🛒 OpenCart – End-to-End Manual Testing & QA Documentation
 
 ![Testing Type](https://img.shields.io/badge/Testing%20Type-Manual%20Testing-blue?style=flat-square)
 ![Test Scenarios](https://img.shields.io/badge/Test%20Scenarios-68-blueviolet?style=flat-square)
 ![Test Cases](https://img.shields.io/badge/Test%20Cases-96-informational?style=flat-square)
 ![Pass Rate](https://img.shields.io/badge/Recorded%20Pass%20Rate-100%25-brightgreen?style=flat-square)
-![Defects](https://img.shields.io/badge/Defects%20Identified-0-lightgrey?style=flat-square)
+![Defects](https://img.shields.io/badge/Defects%20Logged-0-lightgrey?style=flat-square)
+![FR Coverage](https://img.shields.io/badge/Functional%20Coverage-100%25-brightgreen?style=flat-square)
 
 ---
 
@@ -22,79 +23,72 @@
 - [Defect Reporting](#-defect-reporting)
 - [Tools and QA Skills](#-tools-and-qa-skills)
 - [How to Explore This Project](#-how-to-explore-this-project)
-- [Limitations and Future Enhancements](#-limitations-and-future-enhancements)
+- [Limitations and Roadmap](#-limitations-and-roadmap)
 - [Author](#-author)
 
 ---
 
 ## 📌 Project Overview
 
-This is an end-to-end **Manual Testing Portfolio Project** performed on the OpenCart demo e-commerce website.
+A manual testing portfolio project on the **OpenCart** demo e-commerce website. It covers requirements, test planning, test scenarios, test cases, traceability, execution reporting, defect reporting and a test summary.
 
-The project follows the Software Testing Life Cycle (STLC), covering requirement analysis, test planning, test scenario identification, detailed test case design, test execution, requirement traceability, defect reporting, and test summary preparation.
-
-The main objective is to validate the major functionalities of an e-commerce application and demonstrate practical knowledge of manual testing concepts and QA documentation.
+---
 
 ## 🌐 Application Under Test
 
-| Details | Information |
-|---|---|
-| Application | OpenCart Demo Store |
-| Application URL | https://demo.opencart.com/ |
-| Application Type | E-commerce Web Application |
-| Testing Type | Manual Testing |
-| Testing Approach | Black-box Testing |
-| Testing Level | System Testing |
-| Browser | Google Chrome |
-| Operating System | Windows 11 |
+- **Application:** OpenCart demo store
+- **URL:** https://demo.opencart.com/
+- **Type:** E-commerce web application
+- **Environment:** Google Chrome 159.0.8154.113 on Windows 11 (26H2)
+- **Approach:** Manual, black-box, system testing
+
+---
 
 ## 🎯 Project Objectives
 
-1. Analyze and document functional and non-functional requirements.
-2. Prepare a structured test plan defining scope, approach, risks, and exit criteria.
-3. Design 68 high-level test scenarios.
-4. Create 96 detailed test cases with preconditions, test data, execution steps, and expected results.
-5. Execute test cases and record actual results.
-6. Maintain a Requirement Traceability Matrix (RTM).
-7. Maintain a defect report.
-8. Prepare a test summary report based on execution results.
+1. Define 63 functional and 10 non-functional requirements.
+2. Plan the scope, approach, risks and exit criteria.
+3. Design 68 test scenarios and 96 detailed test cases.
+4. Record execution results.
+5. Trace requirements to scenarios and test cases.
+6. Report coverage gaps and limitations.
+
+---
 
 ## 📁 Repository Structure
 
-```text
-OpenCart-Manual-Testing/
-│
-├── README.md
-│
-├── Documents/
-│   ├── 01_Requirements_Specification_Document.docx
-│   ├── 02_Test_Plan_Document.docx
-│   ├── 03_Test_Scenarios.xlsx
-│   ├── 04_Detailed_Test_Cases.xlsx
-│   ├── 05_Requirement_Traceability_Matrix.xlsx
-│   ├── 06_Test_Execution_Report.xlsx
-│   ├── 07_Defect_Report.xlsx
-│   └── 08_Test_Summary_Report.docx
-│
-└── Screenshots/
 ```
+OpenCart-Manual-Testing/
+├── .gitignore
+├── README.md
+├── 01_Requirements_Specification_Document.docx
+├── 02_Test_Plan_Document.docx
+├── 03_Test_Scenarios.xlsx
+├── 04_Detailed_Test_Cases.xlsx
+├── 05_Requirement_Traceability_Matrix.xlsx
+├── 06_Test_Execution_Report.xlsx
+├── 07_Defect_Report.xlsx
+└── 08_Test_Summary_Report.docx
+```
+
+---
 
 ## 📑 STLC Deliverables
 
-| # | Artifact | File | Description |
+| # | Artifact | File | Details |
 |---|---|---|---|
-| 1 | Requirements Specification Document | `01_Requirements_Specification_Document.docx` | Functional and non-functional requirements |
-| 2 | Test Plan | `02_Test_Plan_Document.docx` | Scope, strategy, risks, schedule, and criteria |
-| 3 | Test Scenarios | `03_Test_Scenarios.xlsx` | 68 scenarios (TS-001 to TS-068) |
-| 4 | Detailed Test Cases | `04_Detailed_Test_Cases.xlsx` | 96 test cases (TC-001 to TC-096) |
-| 5 | RTM | `05_Requirement_Traceability_Matrix.xlsx` | Functional requirement traceability |
-| 6 | Test Execution Report | `06_Test_Execution_Report.xlsx` | Execution status and actual results |
-| 7 | Defect Report | `07_Defect_Report.xlsx` | Defect tracking template |
-| 8 | Test Summary Report | `08_Test_Summary_Report.docx` | Overall testing results and conclusion |
+| 1 | Requirements | `01_Requirements_Specification_Document.docx` | 63 functional, 10 non-functional |
+| 2 | Test Plan | `02_Test_Plan_Document.docx` | Scope, strategy, risks, criteria |
+| 3 | Test Scenarios | `03_Test_Scenarios.xlsx` | TS-001 to TS-068 |
+| 4 | Test Cases | `04_Detailed_Test_Cases.xlsx` | TC-001 to TC-096 |
+| 5 | Traceability Matrix | `05_Requirement_Traceability_Matrix.xlsx` | 73 requirements |
+| 6 | Execution Report | `06_Test_Execution_Report.xlsx` | Execution log and statistics |
+| 7 | Defect Report | `07_Defect_Report.xlsx` | Blank defect-entry template |
+| 8 | Summary Report | `08_Test_Summary_Report.docx` | Results and conclusion |
+
+---
 
 ## 📋 Test Scenarios and Scope
-
-A total of 68 test scenarios were identified across 13 application modules.
 
 | Module | Scenario IDs | Scenarios | Test Cases |
 |---|---|---:|---:|
@@ -113,94 +107,112 @@ A total of 68 test scenarios were identified across 13 application modules.
 | Logout | TS-066 to TS-068 | 3 | 4 |
 | **Total** | | **68** | **96** |
 
+---
+
 ## 📊 Test Execution Results
 
-The following results are based on the recorded test execution cycle.
+Results are as recorded by the tester. Screenshots were not captured.
 
 | Metric | Count |
 |---|---:|
-| Total Test Cases Designed | 96 |
-| Test Cases Executed | 96 |
+| Test cases designed | 96 |
 | Passed | 96 |
 | Failed | 0 |
 | Blocked | 0 |
-| Not Executed | 0 |
-| Defects Identified | 0 |
+| Not executed | 0 |
+| Defects logged | 0 |
 
-**Recorded Pass Rate: 100%**
-
-All 96 test cases passed during the recorded execution cycle. No defects were identified within the tested scope and environment.
-
-*Note: Screenshots were not captured during this test cycle. The recorded results do not establish that the application is completely defect-free.*
+---
 
 ## 🔗 Requirement Traceability Matrix
 
-The Requirement Traceability Matrix establishes the relationship between functional requirements, test scenarios, and detailed test cases.
+| Module | Requirement IDs | Test Case IDs |
+|---|---|---|
+| Home Page | FR-001 to FR-004 | TC-001 to TC-006 |
+| Registration | FR-005 to FR-011 | TC-007 to TC-019 |
+| Login | FR-012 to FR-016 | TC-020 to TC-026 |
+| Account Management | FR-017 to FR-020 | TC-027 to TC-035 |
+| Product Categories | FR-021 to FR-023 | TC-036 to TC-040 |
+| Product Search | FR-024 to FR-027 | TC-041 to TC-047 |
+| Product Details | FR-028 to FR-033 | TC-048 to TC-056 |
+| Product Comparison | FR-034 to FR-036 | TC-057 to TC-061 |
+| Wishlist | FR-037 to FR-039 | TC-062 to TC-066 |
+| Shopping Cart | FR-040 to FR-046 | TC-067 to TC-077 |
+| Checkout | FR-047 to FR-056 | TC-078 to TC-087 |
+| Order Management | FR-056 to FR-060 | TC-088 to TC-092 |
+| Logout | FR-061 to FR-063 | TC-093 to TC-096 |
 
-The RTM includes 63 functional requirements (FR-001 to FR-063) mapped to corresponding test coverage.
+- **Functional requirements:** 63 of 63 mapped to test cases.
+- **Non-functional requirements:** 3 fully covered, 5 partly covered, 2 not covered (NFR-004 responsiveness, NFR-005 page load time).
 
-It helps to:
-
-- Verify functional requirement coverage.
-- Identify requirements associated with test cases.
-- Track testing progress.
-- Identify potential coverage gaps.
-
-Non-functional requirements are documented separately in the Requirements Specification Document and are not included in the current functional RTM coverage count.
+---
 
 ## 🧪 Testing Methodologies
 
 The following testing techniques and methodologies were applied:
 
-- **Functional Testing:** Validating the major application functionalities.
+- **Functional testing:** Validating the major application functionalities.
+
 - **Positive Testing:** Testing the application with valid inputs.
-- **Negative Testing:** Testing invalid inputs and unexpected conditions.
+
+- **Negative Testing:**  Testing invalid inputs and unexpected conditions.
+
 - **Validation Testing:** Checking field validations and error messages.
-- **Boundary Value Analysis:** Checking input boundaries and limits.
-- **Equivalence Partitioning:** Grouping valid and invalid test data.
+
+- **Boundary value analysis:** Checking input boundaries and limits.
+
+- **Equivalence partitioning:**  Grouping valid and invalid test data.
+
 - **UI Testing:** Checking interface elements and navigation.
-- **System Testing:** Validating end-to-end application workflows.
+
+- **System Testing:**  Validating end-to-end application workflows.
+---
 
 ## 🐛 Defect Reporting
 
-No defects were identified during the recorded test execution cycle.
+No defects were logged in this test cycle. `07_Defect_Report.xlsx` provides a template with severity, priority, status, steps to reproduce, expected result and actual result.
 
-The `07_Defect_Report.xlsx` document provides a structured template for recording defects, including:
-
-- Defect ID
-- Defect Description
-- Steps to Reproduce
-- Expected Result
-- Actual Result
-- Severity
-- Priority
-- Status
-
-The defect report is maintained for documenting defects in future testing cycles.
+---
 
 ## 🛠️ Tools and QA Skills
 
-### Tools Used
+## Tools Used
 
-- Microsoft Excel
-- Microsoft Word
-- Google Chrome
-- Visual Studio Code
-- Git
-- GitHub
+Microsoft Excel
 
-### QA Skills Demonstrated
+Microsoft Word
 
-- Software Testing Life Cycle (STLC)
-- Requirement Analysis
-- Test Planning
-- Test Scenario Design
-- Test Case Design
-- Manual Test Execution
-- Positive and Negative Testing
-- Requirement Traceability
-- Defect Reporting
-- Test Summary Reporting
+Google Chrome
+
+Visual Studio Code
+
+Git
+
+GitHub
+
+## QA Skills Demonstrated
+
+Software Testing Life Cycle (STLC)
+
+Requirement Analysis
+
+Test Planning
+
+Test Scenario Design
+
+Test Case Design
+
+Manual Test Execution
+
+Positive and Negative Testing
+
+Requirement Traceability
+
+Defect Reporting
+
+Test Summary Reporting
+
+---
 
 ## 🔍 How to Explore This Project
 
@@ -212,21 +224,29 @@ The defect report is maintained for documenting defects in future testing cycles
 6. Check the Test Execution Report.
 7. Explore the Defect Report and Test Summary Report.
 
-## 💡 Limitations and Future Enhancements
+---
 
-### Limitations
+## 💡 Limitations and Roadmap
 
-- Screenshots were not captured during the recorded execution cycle.
-- Payment gateway integration and email delivery verification were outside the testing scope.
-- Performance and detailed responsiveness testing were not performed.
-- The OpenCart public demo application may change or reset its data.
+**Limitations**
+Screenshots were not captured during the recorded execution cycle.
 
-### Future Enhancements
+Payment gateway integration and email delivery verification were outside the testing scope.
 
-- Capture and maintain screenshot evidence during a new test cycle.
-- Perform additional browser compatibility and responsive testing.
-- Expand non-functional testing coverage.
-- Learn and implement automation testing for major e-commerce workflows.
+Performance and detailed responsiveness testing were not performed.
+
+The OpenCart public demo application may change or reset its data.
+
+**Future Enhancements**
+Capture and maintain screenshot evidence during a new test cycle.
+
+Perform additional browser compatibility and responsive testing.
+
+Expand non-functional testing coverage.
+
+Learn and implement automation testing for major e-commerce workflows.
+
+---
 
 ## 👨‍💻 Author
 
@@ -236,7 +256,7 @@ The defect report is maintained for documenting defects in future testing cycles
 
 - **GitHub:** https://github.com/krishputta786
 - **Portfolio:** https://krishputta786.github.io/My_Portfolio/
-- **LinkedIn:** Add your LinkedIn profile URL
+- **LinkedIn:** https://www.linkedin.com/in/krishnam-raju-putta-273a8127a/
 
 ---
 
